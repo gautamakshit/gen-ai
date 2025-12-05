@@ -1,0 +1,5 @@
+fruit = np.array(["apple", "banana", "cherry", "watermelon"])
+quantity = np.array([300, 5000, 1000,550])
+colour = np.array(["red", "yellow", "orange", "green"])
+plt.bar(fruit, quantity)
+plt.show()
